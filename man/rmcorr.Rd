@@ -63,7 +63,7 @@ coefficients with repeated observations: Part 1 -- correlation within
 subjects. \emph{BMJ, 310}, 446, \doi{https://doi.org/10.1136/bmj.310.6977.446}
 
 Bland, J.M., & Altman, D.G. (1995b). Calculating correlation
-coefficients with repeated observations: Part 2 -- correlation within
+coefficients with repeated observations: Part 2 -- correlation between
 subjects. \emph{BMJ, 310}, 633, \doi{https://doi.org/10.1136/bmj.310.6980.633}
 }
 \seealso{
